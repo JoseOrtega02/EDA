@@ -1,0 +1,59 @@
+# Compiled object files
+*.obj
+*.o
+*.lo
+*.slo
+
+# Precompiled Headers
+*.pch
+*.gch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (DLLs, SOs, etc.)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug / Release folders
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio cache files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Build results
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# CMake cache if you use CMake with VS
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
